@@ -1,0 +1,17 @@
+node_modules/
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+coverage/
+.idea/
+.vscode/
+*.log
+dist/
+# TypeScript / Vite 缓存
+*.tsbuildinfo
+
+# 调试中产生的临时 SQL/JSON 文件（仓库根目录下的 *.sql/JSON 一般是测试用途，不是源文件）
+/tmp_*.sql
+/tmp_*.json
